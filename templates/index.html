@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Balu-Bot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 10px;
+    }
+    h1 {
+      text-align: center;
+    }
+    #chat-box {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 10px;
+      height: 400px;
+      overflow-y: auto;
+      background: #fafafa;
+    }
+    .msg {
+      margin: 6px 0;
+      padding: 6px 8px;
+      border-radius: 6px;
+      max-width: 80%;
+      word-wrap: break-word;
+    }
+    .user {
+      background: #d1e7ff;
+      margin-left: auto;
+      text-align: right;
+    }
+    .bot {
+      background: #e9ecef;
+      margin-right: auto;
+      text-align: left;
+    }
+    #input-area {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    #message-input {
+      flex: 1;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    #send-btn {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Balu-Bot 🧠</h1>
+  <div id="chat-box"></div>
+
+  <div id="input-area">
+    <input id="message-input" type="text" placeholder="Type your message..." />
+    <button id="send-btn">Send</button>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
